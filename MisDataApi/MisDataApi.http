@@ -1,0 +1,6 @@
+@MisDataApi_HostAddress = http://localhost:5058
+
+GET {{MisDataApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
